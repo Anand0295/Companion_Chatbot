@@ -1,12 +1,12 @@
 # Companion_Chatbot
 
-minimal rule-based companion chatbot with session memory on streamlit. no api keys needed.
+companion chatbot with session memory and optional openai llm mode on streamlit.
 
 ## what it does
-lightweight conversational assistant converted from a tkinter gui to a streamlit chat interface. keeps session message history and responds to greetings, time queries, and open prompts.
+streamlit chat assistant with persistent session memory, optional openai gpt-4o-mini mode via api key, and built-in local fallback replies.
 
 ## what's not working / current limits
-purely rule-based intent matching—not wired to an external llm api.
+full llm replies require entering an openai api key; without one it falls back to local rule-based responses.
 
 ## live app
 [https://anand0295-companion-chatbot-app-bth4zf.streamlit.app/](https://anand0295-companion-chatbot-app-bth4zf.streamlit.app/)
